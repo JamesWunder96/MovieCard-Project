@@ -1,5 +1,6 @@
 import MovieCard from "../components/MovieCard.Jsx"
 import { use, useState } from "react";
+import '../css/Home.css'
 
 function Home() {
     const [searchQuery, setSearchQuery] = useState("");

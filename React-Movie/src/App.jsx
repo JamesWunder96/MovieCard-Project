@@ -3,7 +3,7 @@ import reactLogo from './assets/react.svg'
 import viteLogo from '/vite.svg'
 import Home from "./pages/Home"
 import {Routes, Route} from "react-router-dom"
-import './App.css'
+import './css/App.css'
 import Favorites from './pages/favorites'
 import NavBar from './components/NavBar'
 
